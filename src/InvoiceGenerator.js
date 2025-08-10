@@ -72,20 +72,7 @@ const InvoiceGenerator = () => {
         }
     };
 
-    const calculateSubtotal = () => {
-        return items.reduce((sum, item) => {
-            const itemTotal = item.price * item.quantity;
-            let itemDiscount = 0;
-
-            if (item.discountType === 'percentage') {
-                itemDiscount = itemTotal * (item.discount / 100);
-            } else if (item.discountType === 'fixed') {
-                itemDiscount = Math.min(item.discount, itemTotal);
-            }
-
-            return sum + (itemTotal - itemDiscount);
-        }, 0);
-    };
+    // FIX: Removed the unused 'calculateSubtotal' function that was causing the build error.
 
     const calculateItemsDiscount = () => {
         return items.reduce((sum, item) => {
