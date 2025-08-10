@@ -197,7 +197,6 @@ const InvoiceGenerator = () => {
 
     const rawSubtotal = items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
     const itemsDiscount = calculateItemsDiscount();
-    const subtotal = calculateSubtotal();
     const globalDiscount = calculateDiscount();
     const deliveryFee = getDeliveryFee();
     const total = calculateTotal();
