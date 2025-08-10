@@ -395,11 +395,9 @@ const InvoiceGenerator = () => {
                                     />
                                 </div>
                                 <div>
-                                    <h1 className="text-3xl font-bold text-gray-800">Your Business Name</h1>
-                                    <p className="text-gray-600">123 Business Street</p>
-                                    <p className="text-gray-600">City, State 12345</p>
-                                    <p className="text-gray-600">Phone: (555) 123-4567</p>
-                                    <p className="text-gray-600">Email: info@yourbusiness.com</p>
+                                    <h2 className="text-3xl font-bold text-gray-800">Epistolary Station </h2>
+                                    <p className="text-gray-600">Siem Reap & Phnom Penh, Cambodia</p>
+                                    <p className="text-gray-600">Phone: (855) 89 619 456 & 12 333 058</p>
                                 </div>
                             </div>
                             <div className="text-right">
